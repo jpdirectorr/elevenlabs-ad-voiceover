@@ -1,0 +1,30 @@
+[
+  {
+    "name": "ad_v1_rachel_en",
+    "script": "examples/ad_script_en.txt",
+    "voice": "Rachel",
+    "language": "en",
+    "notes": "Primary English variation - female voice, direct response"
+  },
+  {
+    "name": "ad_v2_adam_en",
+    "script": "examples/ad_script_en.txt",
+    "voice": "Adam",
+    "language": "en",
+    "notes": "English variation - male authority voice"
+  },
+  {
+    "name": "ad_v3_rachel_es",
+    "script": "examples/ad_script_es.txt",
+    "voice": "Rachel",
+    "language": "es",
+    "notes": "Spanish variation for US Hispanic market - female voice"
+  },
+  {
+    "name": "ad_v4_bella_en",
+    "script": "examples/ad_script_en.txt",
+    "voice": "Bella",
+    "language": "en",
+    "notes": "English variation - lifestyle, softer tone"
+  }
+]

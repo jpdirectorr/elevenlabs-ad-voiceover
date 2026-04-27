@@ -1,0 +1,20 @@
+# API Keys - NEVER commit your API key
+.env
+*.env
+
+# Generated audio files
+outputs/
+*.mp3
+*.wav
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
